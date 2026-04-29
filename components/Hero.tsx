@@ -103,7 +103,7 @@ export default function Hero() {
 
           {/* Đoạn giới thiệu được thêm class text-justify để căn đều 2 bên */}
           <p className="hero-reveal text-base text-slate-500 leading-relaxed max-w-xl text-justify">
-            CS student at Ho Chi Minh University of Technology (HCMUT – VNU) with hands-on
+            Computer Science student at Ho Chi Minh University of Technology (HCMUT – VNU) with hands-on
             experience building ETL pipelines, processing streaming data with Kafka, modeling
             data warehouses, and applying ML/NLP for classification and sentiment analysis.
             I turn raw data into meaningful insights and scalable systems.

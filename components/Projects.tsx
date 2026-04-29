@@ -77,7 +77,7 @@ const projectsData = [
   },
   {
     id: 3,
-    title: "News RAG Platform: Semantic Retrieval Pipeline",
+    title: "News RAG Platform",
     type: "Group Project - 4 Members",
     bgImage: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
     github: "https://github.com/tientruong2801/News-RAG",
